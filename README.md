@@ -1,6 +1,7 @@
 TP 1 — Croissance bactérienne et température
 
-Auteur : MENNAD KHEIRA 
+Auteur : MENNAD KHEIRA
+
 Module : Logiciel libre
 
 Objectif
@@ -13,10 +14,13 @@ Données
 
 Reproduire l'analyse
 
-- Créer l'environnement avec Conda.
-- Activer l'environnement tp1.
-- Ouvrir JupyterLab.
-- Exécuter le notebook analyse_croissance.ipynb.
+Créer l'environnement avec Conda.
+
+Activer l'environnement tp1.
+
+Ouvrir JupyterLab.
+
+Exécuter le notebook "analyse_croissance.ipynb".
 
 Licence
 
