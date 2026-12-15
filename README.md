@@ -25,3 +25,6 @@ Exécuter le notebook "analyse_croissance.ipynb".
 Licence
 
 Code : MIT — Données : CC-BY 4.0
+## Courbes de croissance bactérienne
+
+![Courbes de croissance](results/courbes_croissance.png)
